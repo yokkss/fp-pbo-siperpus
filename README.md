@@ -42,7 +42,7 @@ Tanpa winget, unduh JDK dari https://adoptium.net dan Git dari https://git-scm.c
 
 1. Unduh **MySQL Installer** dari https://dev.mysql.com/downloads/installer/ (pilih yang ukurannya besar, "mysql-installer-community").
 2. Pilih **MySQL Server** dan **MySQL Workbench**.
-3. Saat diminta, buat **password root** dan catat baik-baik. Password ini dipakai di langkah 4 dan 5.
+3. Saat diminta, buat **password root** dan catat baik-baik. Password ini dipakai di langkah 4.
 4. Biarkan pengaturan lain bawaan: port **3306**, berjalan sebagai **Windows Service**.
 
 Cek MySQL sudah berjalan (Status harus `Running`):
@@ -54,14 +54,14 @@ Get-Service MySQL*
 ### 3. Ambil proyek
 
 ```powershell
-git clone https://github.com/yokkss/siperpus-desktop.git
+git clone https://github.com/yokkss/fp-pbo-siperpus.git
 ```
 
 ```powershell
-cd siperpus-desktop
+cd fp-pbo-siperpus
 ```
 
-Tanpa Git: buka https://github.com/yokkss/siperpus-desktop, klik **Code → Download ZIP**, ekstrak, lalu buka folder hasil ekstrak di PowerShell.
+Tanpa Git: buka https://github.com/yokkss/fp-pbo-siperpus, klik **Code → Download ZIP**, ekstrak, lalu buka folder hasil ekstrak di PowerShell.
 
 ### 4. Siapkan MySQL untuk aplikasi (sekali saja)
 
