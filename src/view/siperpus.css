@@ -1,0 +1,131 @@
+/* Warna dasar dipakai di jendela utama dan dialog. */
+.root {
+    -fx-font-size: 14px;
+    -fx-base: white;
+    -fx-accent: darkslategray;
+    -fx-focus-color: darkslategray;
+    -fx-faint-focus-color: transparent;
+}
+
+.menu-samping {
+    -fx-background-color: darkslategray;
+    -fx-padding: 28 16 20;
+    -fx-spacing: 8;
+    -fx-pref-width: 206px;
+}
+
+.menu-samping .label {
+    -fx-text-fill: white;
+}
+
+.merek {
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+}
+
+.peran {
+    -fx-padding: 0 0 12 0;
+}
+
+.button {
+    -fx-background-color: white;
+    -fx-text-fill: darkslategray;
+    -fx-background-radius: 6;
+    -fx-border-color: silver;
+    -fx-border-width: 1;
+    -fx-border-radius: 6;
+    -fx-padding: 7 13;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: whitesmoke;
+}
+
+.button:focused {
+    -fx-border-color: darkslategray;
+}
+
+.menu-samping .button {
+    -fx-alignment: center-left;
+    -fx-background-color: darkslategray;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+}
+
+.menu-samping .button:hover,
+.menu-samping .button:focused {
+    -fx-border-color: silver;
+}
+
+.menu-samping .menu-aktif {
+    -fx-background-color: mintcream;
+    -fx-text-fill: darkslategray;
+    -fx-font-weight: bold;
+}
+
+.konten {
+    -fx-background-color: whitesmoke;
+    -fx-padding: 26 28;
+    -fx-spacing: 18;
+}
+
+.judul-halaman {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: darkslategray;
+}
+
+.judul-bagian {
+    -fx-font-weight: bold;
+}
+
+.text-field {
+    -fx-padding: 8 12;
+    -fx-prompt-text-fill: dimgray;
+}
+
+.list-view {
+    -fx-background-color: white;
+    -fx-border-color: gainsboro;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 4;
+}
+
+.list-view:focused {
+    -fx-border-color: dimgray;
+}
+
+.list-cell:filled {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent gainsboro transparent;
+    -fx-padding: 10 12;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: whitesmoke;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: gainsboro;
+    -fx-border-color: transparent transparent dimgray transparent;
+    -fx-text-fill: darkslategray;
+}
+
+.list-cell:empty {
+    -fx-background-color: white;
+}
+
+.ringkasan {
+    -fx-background-color: white;
+    -fx-border-color: gainsboro;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 12 16;
+}
+
+.angka-ringkasan {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}

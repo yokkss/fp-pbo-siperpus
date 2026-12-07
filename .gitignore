@@ -1,0 +1,6 @@
+# File JavaFX diunduh otomatis saat pertama kali menjalankan aplikasi.
+lib/javafx/
+lib/*.jar
+lib/*.part
+database.local.properties
+database.local.*.part
